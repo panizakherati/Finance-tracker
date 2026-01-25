@@ -1,6 +1,5 @@
-def main():
-    print("Hello from finance-tracker!")
-
+def show_menu():
+    pass
 
 if __name__ == "__main__":
-    main()
+    show_menu()
